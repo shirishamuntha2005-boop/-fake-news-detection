@@ -5,3 +5,6 @@ nltk
 matplotlib
 seaborn
 streamlit
+Flask
+Flask-CORS
+joblib

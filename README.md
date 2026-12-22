@@ -1,57 +1,80 @@
-AI-Based Fake News Detection using NLP
-🚀 Problem Statement
+﻿# AI-Based Fake News Detection Using NLP
 
-Misinformation spreads rapidly across social media platforms. The goal of this project is to build a Natural Language Processing (NLP) based classification system that identifies whether a news article is Fake or Genuine.
+## Project Overview
 
-🧠 Approach
+This project uses Natural Language Processing (NLP) and Machine Learning to classify news articles as Real News or Fake News.
 
-Data preprocessing (cleaning, stopword removal)
+## Technologies Used
 
-Feature extraction using TF-IDF
+- Python
+- Pandas
+- Scikit-learn
+- NLTK
+- TF-IDF
+- Logistic Regression
+- Flask
+- HTML, CSS, JavaScript
+- Streamlit
 
-Classification using Logistic Regression
+## Machine Learning Approach
 
-Model evaluation using:
+1. Data Collection - Used real and fake news datasets.
+2. Text Preprocessing - Converted text to lowercase, removed URLs, special characters and stopwords.
+3. Feature Extraction - Used TF-IDF to convert text into numerical features.
+4. Classification - Used Logistic Regression to classify news articles.
+5. Evaluation - Evaluated the model using accuracy, precision, recall, F1-score and confusion matrix.
 
-Accuracy
+## Model Performance
 
-Precision
+- Accuracy: Approximately 99%
+- Precision: 0.99
+- Recall: 0.99
+- F1-Score: 0.99
 
-Recall
+## Features
 
-F1-Score
+- Real and Fake News Classification
+- Prediction Confidence Score
+- Interactive Web Dashboard
+- Model Performance Metrics
+- Confusion Matrix
 
-Confusion Matrix
+## Project Structure
 
-📊 Model Performance
+- app.py - Flask backend
+- model.pkl - Trained Logistic Regression model
+- vectorizer.pkl - TF-IDF vectorizer
+- finaldestination_ml.html - Frontend dashboard
+- hackathon.ipynb - Model development and evaluation notebook
+- requirements.txt - Required Python packages
 
-Accuracy: 98.99%
+## Installation and Setup
 
-Precision: 0.99
+### 1. Clone the Repository
 
-Recall: 0.99
+    git clone https://github.com/munthameenakshi-arch/fake-news-detection.git
+    cd fake-news-detection
 
-F1-Score: 0.99
+### 2. Install Dependencies
 
-The model performs consistently across both fake and real news classes.
+    pip install -r requirements.txt
 
-🔎 Features
+### 3. Download NLTK Stopwords
 
-✅ Fake / Real classification
-✅ Confidence score prediction
-✅ Suspicious keyword extraction
-✅ Performance metrics evaluation
+    python -c "import nltk; nltk.download('stopwords')"
 
-🛠 Technologies Used
+### 4. Run the Flask Application
 
-Python
+    python app.py
 
-Pandas
+### 5. Open in Browser
 
-Scikit-learn
+Visit http://127.0.0.1:5000/
 
-NLTK
+Enter news content to check whether it is Real or Fake.
 
-Matplotlib
+## Author
 
-Seaborn
+Muntha Meenakshi
+
+GitHub: https://github.com/munthameenakshi-arch
